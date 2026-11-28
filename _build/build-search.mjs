@@ -42,6 +42,19 @@ function eachPage(file, name, html, mode) {
       x: strip(body).slice(0, 320),
     });
   });
+
+  // 逐课表：每一行单独建索引，保证第 30 课也能被搜到并直接跳行
+  const rows = [...html.matchAll(/<div class="syl-row" id="([^"]+)">[\s\S]*?<i>([^<]*)<\/i>[\s\S]*?<b>([\s\S]*?)<\/b><p>([\s\S]*?)<\/p>/g)];
+  rows.forEach((m) => {
+    entries.push({
+      u: file,
+      p: name,
+      k: '逐课',
+      t: strip(m[2]) + ' · ' + strip(m[3]),
+      id: m[1],
+      x: strip(m[4]),
+    });
+  });
 }
 
 for (const [file, name] of SPECIAL) {

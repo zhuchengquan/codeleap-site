@@ -129,7 +129,7 @@ a{color:inherit;text-decoration:none}
 .syl-mod:first-child{border-top:0}
 .syl-mod b{font-size:13.5px}
 .syl-mod em{margin-left:auto;font-style:normal;font-size:12px;color:var(--muted)}
-.syl-row{display:grid;grid-template-columns:46px 1fr;gap:10px;padding:10px 18px;border-top:1px solid var(--stroke)}
+.syl-row{display:grid;scroll-margin-top:96px;grid-template-columns:46px 1fr;gap:10px;padding:10px 18px;border-top:1px solid var(--stroke)}
 .syl-row i{font-style:normal;font-family:"JetBrains Mono",monospace;font-size:12px;color:var(--accent);padding-top:2px}
 .syl-row b{display:block;font-size:13.5px;line-height:1.4}
 .syl-row p{margin:3px 0 0;font-size:12.5px;line-height:1.65;color:var(--muted)}
@@ -201,58 +201,58 @@ a{color:inherit;text-decoration:none}
   </div>
   <div class="syllabus">
 <div class="syl-mod"><b>模块 · Python 基础语法</b><em>第 1–12 课</em></div>
-<div class="syl-row"><i>01</i><div><b>第一个程序</b><p>用 print 输出三行，认识缩进</p></div></div>
-<div class="syl-row"><i>02</i><div><b>变量与类型</b><p>int、str、float 各建一个，打印类型</p></div></div>
-<div class="syl-row"><i>03</i><div><b>输入</b><p>用 input 读取名字并打招呼</p></div></div>
-<div class="syl-row"><i>04</i><div><b>算术与优先级</b><p>算三个数的平均分，用括号改变结果</p></div></div>
-<div class="syl-row"><i>05</i><div><b>比较与布尔</b><p>判断成绩是否及格，输出 True / False</p></div></div>
-<div class="syl-row"><i>06</i><div><b>if 分支</b><p>按分数给出三档评价</p></div></div>
-<div class="syl-row"><i>07</i><div><b>if-elif-else</b><p>四个分数区间不重叠、不遗漏</p></div></div>
-<div class="syl-row"><i>08</i><div><b>while 循环</b><p>猜数字，最多 5 次机会</p></div></div>
-<div class="syl-row"><i>09</i><div><b>for 与 range</b><p>打印 1 到 100 的偶数和</p></div></div>
-<div class="syl-row"><i>10</i><div><b>循环嵌套</b><p>打印九九乘法表</p></div></div>
-<div class="syl-row"><i>11</i><div><b>报错阅读</b><p>故意写错一行，从最后一行开始定位</p></div></div>
-<div class="syl-row"><i>12</i><div><b>模块小作品</b><p>命令行口算练习器：出题、判分、计正确率</p></div></div>
+<div class="syl-row" id="l3-01"><i>01</i><div><b>第一个程序</b><p>用 print 输出三行，认识缩进</p></div></div>
+<div class="syl-row" id="l3-02"><i>02</i><div><b>变量与类型</b><p>int、str、float 各建一个，打印类型</p></div></div>
+<div class="syl-row" id="l3-03"><i>03</i><div><b>输入</b><p>用 input 读取名字并打招呼</p></div></div>
+<div class="syl-row" id="l3-04"><i>04</i><div><b>算术与优先级</b><p>算三个数的平均分，用括号改变结果</p></div></div>
+<div class="syl-row" id="l3-05"><i>05</i><div><b>比较与布尔</b><p>判断成绩是否及格，输出 True / False</p></div></div>
+<div class="syl-row" id="l3-06"><i>06</i><div><b>if 分支</b><p>按分数给出三档评价</p></div></div>
+<div class="syl-row" id="l3-07"><i>07</i><div><b>if-elif-else</b><p>四个分数区间不重叠、不遗漏</p></div></div>
+<div class="syl-row" id="l3-08"><i>08</i><div><b>while 循环</b><p>猜数字，最多 5 次机会</p></div></div>
+<div class="syl-row" id="l3-09"><i>09</i><div><b>for 与 range</b><p>打印 1 到 100 的偶数和</p></div></div>
+<div class="syl-row" id="l3-10"><i>10</i><div><b>循环嵌套</b><p>打印九九乘法表</p></div></div>
+<div class="syl-row" id="l3-11"><i>11</i><div><b>报错阅读</b><p>故意写错一行，从最后一行开始定位</p></div></div>
+<div class="syl-row" id="l3-12"><i>12</i><div><b>模块小作品</b><p>命令行口算练习器：出题、判分、计正确率</p></div></div>
 <div class="syl-mod"><b>模块 · 流程控制与函数</b><em>第 13–24 课</em></div>
-<div class="syl-row"><i>13</i><div><b>函数定义</b><p>def 一个打招呼函数，调用三次</p></div></div>
-<div class="syl-row"><i>14</i><div><b>参数</b><p>把名字传进去，换一句问候</p></div></div>
-<div class="syl-row"><i>15</i><div><b>返回值</b><p>写 add(a, b) 返回两数之和</p></div></div>
-<div class="syl-row"><i>16</i><div><b>作用域</b><p>函数内外的同名变量互不影响</p></div></div>
-<div class="syl-row"><i>17</i><div><b>默认参数</b><p>写 power(x, n=2)，不传 n 也能算平方</p></div></div>
-<div class="syl-row"><i>18</i><div><b>函数复用</b><p>把「判断及格」收成一个函数</p></div></div>
-<div class="syl-row"><i>19</i><div><b>循环调用函数</b><p>每个分数都过一遍判断函数</p></div></div>
-<div class="syl-row"><i>20</i><div><b>模块化</b><p>把口算器拆成出题、判分两个函数</p></div></div>
-<div class="syl-row"><i>21</i><div><b>异常初识</b><p>用 try / except 处理输入的不是数字</p></div></div>
-<div class="syl-row"><i>22</i><div><b>调试打印</b><p>在三个位置加 print，找出循环停不下来的原因</p></div></div>
-<div class="syl-row"><i>23</i><div><b>代码注释</b><p>给三个函数各写一句说明</p></div></div>
-<div class="syl-row"><i>24</i><div><b>模块小作品</b><p>成绩统计器：平均分、最高分、及格人数</p></div></div>
+<div class="syl-row" id="l3-13"><i>13</i><div><b>函数定义</b><p>def 一个打招呼函数，调用三次</p></div></div>
+<div class="syl-row" id="l3-14"><i>14</i><div><b>参数</b><p>把名字传进去，换一句问候</p></div></div>
+<div class="syl-row" id="l3-15"><i>15</i><div><b>返回值</b><p>写 add(a, b) 返回两数之和</p></div></div>
+<div class="syl-row" id="l3-16"><i>16</i><div><b>作用域</b><p>函数内外的同名变量互不影响</p></div></div>
+<div class="syl-row" id="l3-17"><i>17</i><div><b>默认参数</b><p>写 power(x, n=2)，不传 n 也能算平方</p></div></div>
+<div class="syl-row" id="l3-18"><i>18</i><div><b>函数复用</b><p>把「判断及格」收成一个函数</p></div></div>
+<div class="syl-row" id="l3-19"><i>19</i><div><b>循环调用函数</b><p>每个分数都过一遍判断函数</p></div></div>
+<div class="syl-row" id="l3-20"><i>20</i><div><b>模块化</b><p>把口算器拆成出题、判分两个函数</p></div></div>
+<div class="syl-row" id="l3-21"><i>21</i><div><b>异常初识</b><p>用 try / except 处理输入的不是数字</p></div></div>
+<div class="syl-row" id="l3-22"><i>22</i><div><b>调试打印</b><p>在三个位置加 print，找出循环停不下来的原因</p></div></div>
+<div class="syl-row" id="l3-23"><i>23</i><div><b>代码注释</b><p>给三个函数各写一句说明</p></div></div>
+<div class="syl-row" id="l3-24"><i>24</i><div><b>模块小作品</b><p>成绩统计器：平均分、最高分、及格人数</p></div></div>
 <div class="syl-mod"><b>模块 · 字符串、列表与字典</b><em>第 25–34 课</em></div>
-<div class="syl-row"><i>25</i><div><b>字符串切片</b><p>取名字前两个字、后两个字</p></div></div>
-<div class="syl-row"><i>26</i><div><b>字符串方法</b><p>去空格、转大小写、替换错字</p></div></div>
-<div class="syl-row"><i>27</i><div><b>列表增删</b><p>待办清单添加一项、删掉一项</p></div></div>
-<div class="syl-row"><i>28</i><div><b>列表遍历</b><p>逐项打印，并自动编号</p></div></div>
-<div class="syl-row"><i>29</i><div><b>列表排序</b><p>把 8 个分数从高到低排好</p></div></div>
-<div class="syl-row"><i>30</i><div><b>字典初识</b><p>建立「姓名 → 分数」的对应</p></div></div>
-<div class="syl-row"><i>31</i><div><b>字典遍历</b><p>打印每个人和对应的分数</p></div></div>
-<div class="syl-row"><i>32</i><div><b>嵌套结构</b><p>列表里放字典，存三个学生的信息</p></div></div>
-<div class="syl-row"><i>33</i><div><b>统计</b><p>用字典统计一段话里每个字出现几次</p></div></div>
-<div class="syl-row"><i>34</i><div><b>模块小作品</b><p>家庭记账本：记录、汇总、按类别统计</p></div></div>
+<div class="syl-row" id="l3-25"><i>25</i><div><b>字符串切片</b><p>取名字前两个字、后两个字</p></div></div>
+<div class="syl-row" id="l3-26"><i>26</i><div><b>字符串方法</b><p>去空格、转大小写、替换错字</p></div></div>
+<div class="syl-row" id="l3-27"><i>27</i><div><b>列表增删</b><p>待办清单添加一项、删掉一项</p></div></div>
+<div class="syl-row" id="l3-28"><i>28</i><div><b>列表遍历</b><p>逐项打印，并自动编号</p></div></div>
+<div class="syl-row" id="l3-29"><i>29</i><div><b>列表排序</b><p>把 8 个分数从高到低排好</p></div></div>
+<div class="syl-row" id="l3-30"><i>30</i><div><b>字典初识</b><p>建立「姓名 → 分数」的对应</p></div></div>
+<div class="syl-row" id="l3-31"><i>31</i><div><b>字典遍历</b><p>打印每个人和对应的分数</p></div></div>
+<div class="syl-row" id="l3-32"><i>32</i><div><b>嵌套结构</b><p>列表里放字典，存三个学生的信息</p></div></div>
+<div class="syl-row" id="l3-33"><i>33</i><div><b>统计</b><p>用字典统计一段话里每个字出现几次</p></div></div>
+<div class="syl-row" id="l3-34"><i>34</i><div><b>模块小作品</b><p>家庭记账本：记录、汇总、按类别统计</p></div></div>
 <div class="syl-mod"><b>模块 · Turtle 与 Pygame 实战</b><em>第 35–42 课</em></div>
-<div class="syl-row"><i>35</i><div><b>Turtle 初识</b><p>画一条线、一个正方形</p></div></div>
-<div class="syl-row"><i>36</i><div><b>循环画图</b><p>用循环画正十二边形和螺旋</p></div></div>
-<div class="syl-row"><i>37</i><div><b>颜色与填充</b><p>给三个图形上不同颜色</p></div></div>
-<div class="syl-row"><i>38</i><div><b>Pygame 窗口</b><p>创建 800×600 窗口，画一个矩形</p></div></div>
-<div class="syl-row"><i>39</i><div><b>键盘控制</b><p>方向键移动方块，松开即停</p></div></div>
-<div class="syl-row"><i>40</i><div><b>碰撞检测</b><p>方块碰到边界就停住</p></div></div>
-<div class="syl-row"><i>41</i><div><b>精灵与帧率</b><p>用 clock 把循环稳定在 60 帧</p></div></div>
-<div class="syl-row"><i>42</i><div><b>模块小作品</b><p>贪吃蛇第一版：移动、吃食物、变长</p></div></div>
+<div class="syl-row" id="l3-35"><i>35</i><div><b>Turtle 初识</b><p>画一条线、一个正方形</p></div></div>
+<div class="syl-row" id="l3-36"><i>36</i><div><b>循环画图</b><p>用循环画正十二边形和螺旋</p></div></div>
+<div class="syl-row" id="l3-37"><i>37</i><div><b>颜色与填充</b><p>给三个图形上不同颜色</p></div></div>
+<div class="syl-row" id="l3-38"><i>38</i><div><b>Pygame 窗口</b><p>创建 800×600 窗口，画一个矩形</p></div></div>
+<div class="syl-row" id="l3-39"><i>39</i><div><b>键盘控制</b><p>方向键移动方块，松开即停</p></div></div>
+<div class="syl-row" id="l3-40"><i>40</i><div><b>碰撞检测</b><p>方块碰到边界就停住</p></div></div>
+<div class="syl-row" id="l3-41"><i>41</i><div><b>精灵与帧率</b><p>用 clock 把循环稳定在 60 帧</p></div></div>
+<div class="syl-row" id="l3-42"><i>42</i><div><b>模块小作品</b><p>贪吃蛇第一版：移动、吃食物、变长</p></div></div>
 <div class="syl-mod"><b>模块 · 综合项目与上台演示</b><em>第 43–48 课</em></div>
-<div class="syl-row"><i>43</i><div><b>选题与拆解</b><p>从三个题目里选一个，画功能清单</p></div></div>
-<div class="syl-row"><i>44</i><div><b>数据结构设计</b><p>决定用列表还是字典存数据</p></div></div>
-<div class="syl-row"><i>45</i><div><b>搭第一版</b><p>先跑通核心循环，不加界面</p></div></div>
-<div class="syl-row"><i>46</i><div><b>调试与测试</b><p>设计 5 个测试用例，逐个跑过</p></div></div>
-<div class="syl-row"><i>47</i><div><b>上台彩排</b><p>讲清楚「报错怎么读、怎么改」</p></div></div>
-<div class="syl-row"><i>48</i><div><b>结课展示</b><p>完整演示并回答三个提问</p></div></div>
+<div class="syl-row" id="l3-43"><i>43</i><div><b>选题与拆解</b><p>从三个题目里选一个，画功能清单</p></div></div>
+<div class="syl-row" id="l3-44"><i>44</i><div><b>数据结构设计</b><p>决定用列表还是字典存数据</p></div></div>
+<div class="syl-row" id="l3-45"><i>45</i><div><b>搭第一版</b><p>先跑通核心循环，不加界面</p></div></div>
+<div class="syl-row" id="l3-46"><i>46</i><div><b>调试与测试</b><p>设计 5 个测试用例，逐个跑过</p></div></div>
+<div class="syl-row" id="l3-47"><i>47</i><div><b>上台彩排</b><p>讲清楚「报错怎么读、怎么改」</p></div></div>
+<div class="syl-row" id="l3-48"><i>48</i><div><b>结课展示</b><p>完整演示并回答三个提问</p></div></div>
   </div>
   <p class="syl-note">每节课的代码与讲义都在平台当天下发；课上不要求背语法，要求能看着报错说出「哪一行、什么错、怎么改」。</p>
 </section>
