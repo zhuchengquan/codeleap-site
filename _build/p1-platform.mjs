@@ -73,6 +73,29 @@ const troubles = `
 <tr><th>作业看不到</th><td>确认老师是否已发布；下拉刷新一次列表</td><td>主讲当天课后补发</td></tr>
 </tbody></table></div>`;
 
+const practice = `
+<div class="table-wrap"><table class="matrix">
+<thead><tr><th>题</th><th>排什么</th><th>预计时间</th><th>要验证什么</th></tr></thead>
+<tbody>
+<tr><th>必做 · 同型</th><td>与课堂例题同结构，换一个情境</td><td>10–15 分钟</td><td>当堂内容能不能独立复现</td></tr>
+<tr><th>变式 · 改条件</th><td>加一个边界，或改一条规则</td><td>10–15 分钟</td><td>是理解了，还是记住了步骤</td></tr>
+<tr><th>挑战 · 选做</th><td>比当堂多一步，不超纲</td><td>15–20 分钟</td><td>给学有余力的孩子，不强制完成</td></tr>
+</tbody></table></div>
+<div class="two">
+<div class="box"><h4>判题只看通过，不看排名</h4><ul>
+<li><b>提交后：</b>只显示通过 / 未通过，不显示全班排名。</li>
+<li><b>错 3 次：</b>自动推一条提示，定位到出错的那一行，不给完整代码。</li>
+<li><b>一周后：</b>错题自动回到题单，重做一次；仍错，进专题课。</li>
+<li><b>家长端：</b>只看完成数、最后一次提交时间、错题有没有重做。</li>
+</ul></div>
+<div class="box"><h4>三条不</h4><ul>
+<li><b>不抄题解。</b>抄一次，下一题还是不会；老师能看出提交时间与调试记录对不上。</li>
+<li><b>不跳题。</b>必做没通过，不开放变式；跳过去只会在下一节课卡住。</li>
+<li><b>不刷数量。</b>一周三题就够，刷十题不总结，等于没练。</li>
+</ul></div>
+</div>
+<div class="note"><b>总时长 30–40 分钟：</b>做不完不熬夜，第二天把卡住的那一步告诉老师；题单可以顺延，不额外收费。</div>`;
+
 const body =
   sec({
     kicker: "账号体系",
@@ -97,6 +120,12 @@ const body =
     h2: "你能看到什么，看不到什么",
     intro: "把「看不到」的部分主动说清楚，比列一堆功能更能建立信任。",
     content: parentView,
+  }) +
+  sec({
+    kicker: "课后练习",
+    h2: "一周三题，不刷榜",
+    intro: "课堂解决「有人教」，练习解决「自己会」。题单每周固定三题，家长不用另找题库，也不用陪着刷。",
+    content: practice,
   }) +
   sec({
     kicker: "数据与隐私",
