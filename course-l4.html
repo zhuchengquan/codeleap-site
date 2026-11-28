@@ -123,6 +123,19 @@ a{color:inherit;text-decoration:none}
 .sbox .item span{font-size:11.5px;color:var(--faint,#8695ab);white-space:nowrap}
 .sbox .empty{padding:24px 14px;font-size:13px;color:var(--faint,#8695ab);text-align:center}
 /* /cl-ss:css */
+<style id="syllabus-css">
+.syllabus{margin-top:18px;border:1px solid var(--stroke);border-radius:var(--radius);overflow:hidden;background:var(--glass-2);box-shadow:var(--shadow)}
+.syl-mod{display:flex;align-items:baseline;gap:10px;padding:12px 18px;background:rgba(43,123,243,.08);border-top:1px solid var(--stroke)}
+.syl-mod:first-child{border-top:0}
+.syl-mod b{font-size:13.5px}
+.syl-mod em{margin-left:auto;font-style:normal;font-size:12px;color:var(--muted)}
+.syl-row{display:grid;grid-template-columns:46px 1fr;gap:10px;padding:10px 18px;border-top:1px solid var(--stroke)}
+.syl-row i{font-style:normal;font-family:"JetBrains Mono",monospace;font-size:12px;color:var(--accent);padding-top:2px}
+.syl-row b{display:block;font-size:13.5px;line-height:1.4}
+.syl-row p{margin:3px 0 0;font-size:12.5px;line-height:1.65;color:var(--muted)}
+.syl-note{margin:12px 2px 0;font-size:12.5px;line-height:1.7;color:var(--faint)}
+@media(max-width:520px){.syl-row{grid-template-columns:36px 1fr;padding:10px 14px}.syl-mod{padding:11px 14px}.syl-mod em{display:none}}
+</style>
 </style>
 </head>
 <body>
@@ -180,7 +193,71 @@ a{color:inherit;text-decoration:none}
     </div>
   </section>
 
-  <section class="sec">
+  <section class="sec" id="syllabus">
+  <div class="sec-head">
+    <span>逐课表</span>
+    <h2>48 节课，一节一行</h2>
+    <p>每一节课都对应一个能提交的动作：写出来、造数据、验样例、算复杂度。不按「讲完一章再练」，讲一段就上手一段。</p>
+  </div>
+  <div class="syllabus">
+<div class="syl-mod"><b>模块 · C++ 语法与 STL</b><em>第 1–10 课</em></div>
+<div class="syl-row"><i>01</i><div><b>第一个 C++ 程序</b><p>编译运行 Hello, World，认出 main 与 return 0</p></div></div>
+<div class="syl-row"><i>02</i><div><b>变量与类型</b><p>int、long long、double、char 各建一个，做一次溢出实验</p></div></div>
+<div class="syl-row"><i>03</i><div><b>输入输出</b><p>用 cin / cout 读三个数并求和</p></div></div>
+<div class="syl-row"><i>04</i><div><b>条件与循环</b><p>判断闰年，打印 1 到 n</p></div></div>
+<div class="syl-row"><i>05</i><div><b>数组</b><p>存 10 个数，求最大值与下标</p></div></div>
+<div class="syl-row"><i>06</i><div><b>字符串</b><p>读入一个单词，输出长度与首字母</p></div></div>
+<div class="syl-row"><i>07</i><div><b>vector</b><p>用 push_back 存不定长数据，遍历输出</p></div></div>
+<div class="syl-row"><i>08</i><div><b>sort</b><p>把 8 个成绩从高到低排序</p></div></div>
+<div class="syl-row"><i>09</i><div><b>STL 容器</b><p>用 set 去重、用 map 统计单词次数</p></div></div>
+<div class="syl-row"><i>10</i><div><b>模块小测</b><p>5 道 CSP-J 第一题难度题，限时 60 分钟</p></div></div>
+<div class="syl-mod"><b>模块 · 排序、二分与模拟</b><em>第 11–18 课</em></div>
+<div class="syl-row"><i>11</i><div><b>冒泡排序</b><p>手写一遍，数出比较与交换次数</p></div></div>
+<div class="syl-row"><i>12</i><div><b>选择与插入排序</b><p>比较三种排序在不同数据上的表现</p></div></div>
+<div class="syl-row"><i>13</i><div><b>结构体排序</b><p>按总分排序，总分相同按学号</p></div></div>
+<div class="syl-row"><i>14</i><div><b>二分查找</b><p>在有序数组里找目标，输出下标</p></div></div>
+<div class="syl-row"><i>15</i><div><b>二分答案</b><p>求「最小可行值」：砍树与分巧克力</p></div></div>
+<div class="syl-row"><i>16</i><div><b>前缀和</b><p>预处理后 O(1) 求区间和</p></div></div>
+<div class="syl-row"><i>17</i><div><b>差分</b><p>区间加同一个数，最后还原数组</p></div></div>
+<div class="syl-row"><i>18</i><div><b>模拟</b><p>按题意一步步模拟队列叫号与日期推移</p></div></div>
+<div class="syl-mod"><b>模块 · 递归与搜索</b><em>第 19–30 课</em></div>
+<div class="syl-row"><i>19</i><div><b>递归初识</b><p>写阶乘与斐波那契，观察调用层数</p></div></div>
+<div class="syl-row"><i>20</i><div><b>递归三要素</b><p>终止条件、缩小规模、合并结果</p></div></div>
+<div class="syl-row"><i>21</i><div><b>汉诺塔</b><p>打印每一步移动，数出总步数</p></div></div>
+<div class="syl-row"><i>22</i><div><b>全排列</b><p>输出 1 到 n 的所有排列</p></div></div>
+<div class="syl-row"><i>23</i><div><b>子集枚举</b><p>每个元素选或不选，输出所有子集</p></div></div>
+<div class="syl-row"><i>24</i><div><b>DFS 迷宫</b><p>判断从起点能否走到终点</p></div></div>
+<div class="syl-row"><i>25</i><div><b>DFS 连通块</b><p>数出一张地图上有几个岛屿</p></div></div>
+<div class="syl-row"><i>26</i><div><b>BFS 最短路</b><p>求迷宫从起点到终点的最少步数</p></div></div>
+<div class="syl-row"><i>27</i><div><b>队列</b><p>手写队列，理解先进先出</p></div></div>
+<div class="syl-row"><i>28</i><div><b>剪枝</b><p>提前排除不可能的分支，减少搜索量</p></div></div>
+<div class="syl-row"><i>29</i><div><b>记忆化</b><p>用数组存已算结果，避免重复递归</p></div></div>
+<div class="syl-row"><i>30</i><div><b>模块小测</b><p>搜索三题限时 90 分钟</p></div></div>
+<div class="syl-mod"><b>模块 · 动态规划入门</b><em>第 31–40 课</em></div>
+<div class="syl-row"><i>31</i><div><b>递推</b><p>爬楼梯：每次 1 或 2 阶，求方案数</p></div></div>
+<div class="syl-row"><i>32</i><div><b>01 背包</b><p>每件物品选或不选，求最大价值</p></div></div>
+<div class="syl-row"><i>33</i><div><b>完全背包</b><p>每种物品无限件，求最大价值</p></div></div>
+<div class="syl-row"><i>34</i><div><b>最长上升子序列</b><p>先写 O(n²)，再观察优化空间</p></div></div>
+<div class="syl-row"><i>35</i><div><b>最长公共子序列</b><p>两个字符串的最长公共部分</p></div></div>
+<div class="syl-row"><i>36</i><div><b>区间 DP</b><p>合并石子：最后一次合并的位置</p></div></div>
+<div class="syl-row"><i>37</i><div><b>树形 DP 初识</b><p>选或不选节点，父子不能同时选</p></div></div>
+<div class="syl-row"><i>38</i><div><b>状态设计</b><p>用几维数组表示「考虑到哪、还剩多少」</p></div></div>
+<div class="syl-row"><i>39</i><div><b>空间优化</b><p>用滚动数组把一维压掉</p></div></div>
+<div class="syl-row"><i>40</i><div><b>模块小测</b><p>DP 三题，写出状态转移方程再写代码</p></div></div>
+<div class="syl-mod"><b>模块 · 真题与模拟赛讲评</b><em>第 41–48 课</em></div>
+<div class="syl-row"><i>41</i><div><b>读题训练</b><p>圈出数据范围、输入输出格式与边界</p></div></div>
+<div class="syl-row"><i>42</i><div><b>样例验证</b><p>手算样例，列出检查表</p></div></div>
+<div class="syl-row"><i>43</i><div><b>暴力拿分</b><p>先写能过小数据的版本，拿稳部分分</p></div></div>
+<div class="syl-row"><i>44</i><div><b>对拍</b><p>用暴力程序验证优化程序的正确性</p></div></div>
+<div class="syl-row"><i>45</i><div><b>模拟赛一</b><p>3 题 2 小时，按比赛规则提交</p></div></div>
+<div class="syl-row"><i>46</i><div><b>模拟赛二</b><p>3 题 2 小时，换一套题再打</p></div></div>
+<div class="syl-row"><i>47</i><div><b>讲评与订正</b><p>每题写一句错因与下次动作</p></div></div>
+<div class="syl-row"><i>48</i><div><b>结课展示</b><p>复盘一场比赛：时间分配、取舍、检查</p></div></div>
+  </div>
+  <p class="syl-note">第 45、46 课是两场完整模拟赛，按 CSP-J 规则计时与提交；赛后不只报分数，每题都要写「错因」与「下次先做什么」。</p>
+</section>
+
+<section class="sec">
     <div class="sec-head">
       <span>会做出什么</span>
       <h2 id="ps3">三个能拿出手的作品</h2>
