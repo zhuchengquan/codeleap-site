@@ -86,12 +86,29 @@ const schedule = `
   </ul></div>
 </div>`;
 
+const lessons = `
+<div class="table-wrap"><table class="matrix">
+<thead><tr><th>阶段</th><th>五个模块（课时）</th><th>三个可验证的节点</th><th>逐课表</th></tr></thead>
+<tbody>
+<tr><th>L1 启蒙</th><td>认识 8 · 运动 10 · 循环 12 · 广播 10 · 项目 8</td><td>第 8 课会打招呼的小人；第 30 课接水果；第 48 课结课展示</td><td><a href="course-l1.html#syllabus">48 节</a></td></tr>
+<tr><th>L2 进阶</th><td>变量 10 · 列表函数 12 · 克隆 10 · 传感器 8 · 项目 8</td><td>第 10 课计分游戏；第 32 课打地鼠；第 40 课智能小夜灯</td><td><a href="course-l2.html#syllabus">48 节</a></td></tr>
+<tr><th>L3 Python</th><td>语法 12 · 函数 12 · 列表字典 10 · Pygame 8 · 项目 6</td><td>第 12 课口算器；第 34 课家庭记账本；第 42 课贪吃蛇</td><td><a href="course-l3.html#syllabus">48 节</a></td></tr>
+<tr><th>L4 C++</th><td>语法 STL 10 · 排序二分 8 · 递归搜索 12 · 动规 10 · 模拟赛 8</td><td>第 10 课语法小测；第 30 课搜索小测；第 48 课模拟赛复盘</td><td><a href="course-l4.html#syllabus">48 节</a></td></tr>
+</tbody></table></div>
+<div class="note"><b>192 节怎么用：</b>四个阶段各 48 节，不包含集训营与补课。家长不必按课次催进度，只看每个模块结束时孩子能不能独立做出那一件东西；课次允许前后微调一节，逐课表里已写明。</div>`;
+
 const body =
   sec({
     kicker: "主矩阵",
     h2: "四个阶段，各自对应什么考级与比赛",
     intro: "这张表是全站最该被收藏的一页。左侧是课程，右侧是出口，中间是可以被验证的能力。",
     content: matrix,
+  }) +
+  sec({
+    kicker: "逐课地图",
+    h2: "192 节课，四级各 48 节",
+    intro: "不只看「学什么」，也看「第几节课做出什么」。四个阶段各有一份 48 节逐课表，点进去能看到每一节的主题与当堂产出。",
+    content: lessons,
   }) +
   sec({
     kicker: "典型节奏",
