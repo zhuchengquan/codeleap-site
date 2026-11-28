@@ -65,7 +65,7 @@ python -m http.server 8000
 
 ## 上线前必须替换的内容
 
-- 所有 `https://codeleap.example/` 域名（`canonical`、`og:url`、`sitemap.xml`、`robots.txt`）。
+- 域名已统一为 `https://zhuchengquan.github.io/codeleap-site/`（`canonical`、`og:url`、`sitemap.xml`、`robots.txt` 均已指向线上）。如绑定自定义域名，再全站替换一次。
 - 机构名称、校区地址、电话、微信、邮箱。
 - 师资姓名与履历、学员统计数据、竞赛成绩。
 - 价格、优惠规则、退费条款（需与真实合同一致）。

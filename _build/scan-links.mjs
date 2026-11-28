@@ -32,7 +32,7 @@ else for (const [f, list] of missingByFile) console.log(`  ${f}: ${[...new Set(l
 
 // sitemap coverage
 const sm = fs.readFileSync(path.join(ROOT, 'sitemap.xml'), 'utf8');
-const locs = [...sm.matchAll(/<loc>https:\/\/codeleap\.example\/([^<]+)<\/loc>/g)].map(m => m[1]);
+const locs = [...sm.matchAll(/<loc>https:\/\/zhuchengquan\.github\.io\/codeleap-site\/([^<]+)<\/loc>/g)].map(m => m[1]);
 const inSitemap = new Set(locs);
 const orphan = files.filter(f => !inSitemap.has(f));
 const phantom = locs.filter(l => !fs.existsSync(path.join(ROOT, l)));

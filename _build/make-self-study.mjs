@@ -12,10 +12,10 @@ const DESC = '入门阶段的自学资源确实够用，但反馈、节奏、同
 
 out = out.replace(/<title>[^<]*<\/title>/, `<title>${TITLE} · 码跃少儿编程</title>`);
 out = out.replace(/<meta name="description" content="[^"]*">/, `<meta name="description" content="${DESC}">`);
-out = out.replace(/<link rel="canonical" href="[^"]*">/, '<link rel="canonical" href="https://codeleap.example/blog-self-study.html">');
+out = out.replace(/<link rel="canonical" href="[^"]*">/, '<link rel="canonical" href="https://zhuchengquan.github.io/codeleap-site/blog-self-study.html">');
 out = out.replace(/<meta property="og:title" content="[^"]*">/, `<meta property="og:title" content="${TITLE}">`);
 out = out.replace(/<meta property="og:description" content="[^"]*">/, `<meta property="og:description" content="${DESC}">`);
-out = out.replace(/<meta property="og:url" content="[^"]*">/, '<meta property="og:url" content="https://codeleap.example/blog-self-study.html">');
+out = out.replace(/<meta property="og:url" content="[^"]*">/, '<meta property="og:url" content="https://zhuchengquan.github.io/codeleap-site/blog-self-study.html">');
 
 const a1 = out.indexOf('<article class="art">');
 const a2 = out.indexOf('</article>');

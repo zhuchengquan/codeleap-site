@@ -232,12 +232,12 @@ export function shell({ file, title, desc, tagline, eyebrow, h1, lead, stats, bo
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${title}</title>
 <meta name="description" content="${desc}">
-<link rel="canonical" href="https://codeleap.example/${file}">
+<link rel="canonical" href="https://zhuchengquan.github.io/codeleap-site/${file}">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="码跃少儿编程 CodeLeap">
 <meta property="og:title" content="${title}">
 <meta property="og:description" content="${desc}">
-<meta property="og:url" content="https://codeleap.example/${file}">
+<meta property="og:url" content="https://zhuchengquan.github.io/codeleap-site/${file}">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232b7bf3'/%3E%3Ctext x='16' y='22' font-size='16' font-family='sans-serif' fill='%23fff' text-anchor='middle'%3E%E7%A0%81%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://miaoda.feishu.cn" crossorigin>

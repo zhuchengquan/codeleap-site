@@ -1,246 +1,246 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
   码跃少儿编程站点地图
-  正式上线前请把所有 https://codeleap.example 替换为真实域名，
+  正式上线前请把所有 https://zhuchengquan.github.io/codeleap-site 替换为真实域名，
   并同步修改 robots.txt 中的 Sitemap 地址。
   404.html 标记为 noindex，不列入本图。
 -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://codeleap.example/index.html</loc>
+    <loc>https://zhuchengquan.github.io/codeleap-site/index.html</loc>
     <lastmod>2026-11-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://codeleap.example/camp.html</loc>
+    <loc>https://zhuchengquan.github.io/codeleap-site/camp.html</loc>
     <lastmod>2026-11-26</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://codeleap.example/enroll.html</loc>
+    <loc>https://zhuchengquan.github.io/codeleap-site/enroll.html</loc>
     <lastmod>2026-11-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://codeleap.example/parent.html</loc>
+    <loc>https://zhuchengquan.github.io/codeleap-site/parent.html</loc>
     <lastmod>2026-11-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://codeleap.example/results.html</loc>
+    <loc>https://zhuchengquan.github.io/codeleap-site/results.html</loc>
     <lastmod>2026-11-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://codeleap.example/course-l1.html</loc>
+    <loc>https://zhuchengquan.github.io/codeleap-site/course-l1.html</loc>
     <lastmod>2026-11-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://codeleap.example/course-l2.html</loc>
+    <loc>https://zhuchengquan.github.io/codeleap-site/course-l2.html</loc>
     <lastmod>2026-11-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://codeleap.example/course-l3.html</loc>
+    <loc>https://zhuchengquan.github.io/codeleap-site/course-l3.html</loc>
     <lastmod>2026-11-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://codeleap.example/course-l4.html</loc>
+    <loc>https://zhuchengquan.github.io/codeleap-site/course-l4.html</loc>
     <lastmod>2026-11-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://codeleap.example/blog.html</loc>
+    <loc>https://zhuchengquan.github.io/codeleap-site/blog.html</loc>
     <lastmod>2026-11-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://codeleap.example/blog-when-to-start.html</loc>
+    <loc>https://zhuchengquan.github.io/codeleap-site/blog-when-to-start.html</loc>
     <lastmod>2026-11-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://codeleap.example/blog-gesp-1.html</loc>
+    <loc>https://zhuchengquan.github.io/codeleap-site/blog-gesp-1.html</loc>
     <lastmod>2026-11-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://codeleap.example/blog-after-scratch.html</loc>
+    <loc>https://zhuchengquan.github.io/codeleap-site/blog-after-scratch.html</loc>
     <lastmod>2026-11-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://codeleap.example/team.html</loc>
-    <lastmod>2026-11-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://codeleap.example/campus.html</loc>
+    <loc>https://zhuchengquan.github.io/codeleap-site/team.html</loc>
     <lastmod>2026-11-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://codeleap.example/brochure.html</loc>
+    <loc>https://zhuchengquan.github.io/codeleap-site/campus.html</loc>
+    <lastmod>2026-11-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://zhuchengquan.github.io/codeleap-site/brochure.html</loc>
     <lastmod>2026-11-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://codeleap.example/curriculum-map.html</loc>
+    <loc>https://zhuchengquan.github.io/codeleap-site/curriculum-map.html</loc>
     <lastmod>2026-11-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://codeleap.example/platform.html</loc>
+    <loc>https://zhuchengquan.github.io/codeleap-site/platform.html</loc>
     <lastmod>2026-11-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://codeleap.example/assessment.html</loc>
+    <loc>https://zhuchengquan.github.io/codeleap-site/assessment.html</loc>
     <lastmod>2026-11-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://codeleap.example/studio.html</loc>
+    <loc>https://zhuchengquan.github.io/codeleap-site/studio.html</loc>
     <lastmod>2026-11-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://codeleap.example/hardware.html</loc>
+    <loc>https://zhuchengquan.github.io/codeleap-site/hardware.html</loc>
     <lastmod>2026-11-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://codeleap.example/teaching.html</loc>
+    <loc>https://zhuchengquan.github.io/codeleap-site/teaching.html</loc>
     <lastmod>2026-11-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://codeleap.example/admissions.html</loc>
+    <loc>https://zhuchengquan.github.io/codeleap-site/admissions.html</loc>
     <lastmod>2026-11-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://codeleap.example/family.html</loc>
+    <loc>https://zhuchengquan.github.io/codeleap-site/family.html</loc>
     <lastmod>2026-11-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://codeleap.example/operations.html</loc>
+    <loc>https://zhuchengquan.github.io/codeleap-site/operations.html</loc>
     <lastmod>2026-11-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://codeleap.example/legal.html</loc>
+    <loc>https://zhuchengquan.github.io/codeleap-site/legal.html</loc>
     <lastmod>2026-11-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.4</priority>
   </url>
   <url>
-    <loc>https://codeleap.example/study-mode.html</loc>
+    <loc>https://zhuchengquan.github.io/codeleap-site/study-mode.html</loc>
     <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://codeleap.example/stage-finder.html</loc>
+    <loc>https://zhuchengquan.github.io/codeleap-site/stage-finder.html</loc>
     <lastmod>2026-11-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://codeleap.example/plan-calculator.html</loc>
+    <loc>https://zhuchengquan.github.io/codeleap-site/plan-calculator.html</loc>
     <lastmod>2026-11-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://codeleap.example/blog-format-choice.html</loc>
+    <loc>https://zhuchengquan.github.io/codeleap-site/blog-format-choice.html</loc>
     <lastmod>2026-11-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://codeleap.example/blog-competition-path.html</loc>
+    <loc>https://zhuchengquan.github.io/codeleap-site/blog-competition-path.html</loc>
     <lastmod>2026-11-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://codeleap.example/blog-math.html</loc>
+    <loc>https://zhuchengquan.github.io/codeleap-site/blog-math.html</loc>
     <lastmod>2026-11-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://codeleap.example/blog-trial.html</loc>
+    <loc>https://zhuchengquan.github.io/codeleap-site/blog-trial.html</loc>
     <lastmod>2026-11-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://codeleap.example/blog-online.html</loc>
+    <loc>https://zhuchengquan.github.io/codeleap-site/blog-online.html</loc>
     <lastmod>2026-11-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://codeleap.example/blog-self-study.html</loc>
+    <loc>https://zhuchengquan.github.io/codeleap-site/blog-self-study.html</loc>
     <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://codeleap.example/blog-quit.html</loc>
+    <loc>https://zhuchengquan.github.io/codeleap-site/blog-quit.html</loc>
     <lastmod>2026-11-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>  <url>
-    <loc>https://codeleap.example/faq.html</loc>
+    <loc>https://zhuchengquan.github.io/codeleap-site/faq.html</loc>
     <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://codeleap.example/pricing.html</loc>
+    <loc>https://zhuchengquan.github.io/codeleap-site/pricing.html</loc>
     <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://codeleap.example/site-map.html</loc>
+    <loc>https://zhuchengquan.github.io/codeleap-site/site-map.html</loc>
     <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://codeleap.example/level-test.html</loc>    <lastmod>2026-11-28</lastmod>
+    <loc>https://zhuchengquan.github.io/codeleap-site/level-test.html</loc>    <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url></urlset>
