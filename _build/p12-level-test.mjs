@@ -106,6 +106,29 @@ const use = `
   <div class="c"><i class="x">×</i><span><b>一次结果不算数。</b>隔两周再做一次，看的是稳定，不是运气。</span></div>
 </div>`;
 
+const cases = `
+<div class="table-wrap"><table class="matrix">
+<thead><tr><th>题号 · 考点</th><th>小宇（三升四）</th><th>小然（六升七）</th><th>小满（二升三）</th></tr></thead>
+<tbody>
+<tr><th>Q1 · 顺序与先后</th><td>对</td><td>错</td><td>对</td></tr>
+<tr><th>Q2 · 循环次数</th><td>对</td><td>错</td><td>对</td></tr>
+<tr><th>Q3 · 条件分支</th><td>对</td><td>对</td><td>对</td></tr>
+<tr><th>Q4 · 变量追踪</th><td>对</td><td>对</td><td>对</td></tr>
+<tr><th>Q5 · 列表索引</th><td>错</td><td>对</td><td>未做</td></tr>
+<tr><th>Q6 · 嵌套循环</th><td>对</td><td>对</td><td>错</td></tr>
+<tr><th>Q7 · 边界与取等</th><td>错</td><td>对</td><td>错</td></tr>
+<tr><th>Q8 · 读题细节</th><td>对</td><td>对</td><td>错</td></tr>
+<tr><th>得分</th><td><b>6 / 8</b></td><td><b>6 / 8</b></td><td><b>5 / 8</b>（后四题不计）</td></tr>
+</tbody></table></div>
+<div class="table-wrap" style="margin-top:14px"><table class="matrix">
+<thead><tr><th>孩子</th><th>错在哪</th><th>我们的结论</th><th>我们不建议</th></tr></thead>
+<tbody>
+<tr><th>小宇</th><td>错在 Q5 列表索引、Q7 边界取等——都属抽象符号层面</td><td>进 L3，前 4 课加两次列表专项；第二次做这套题再确认</td><td>不建议直接跳 L4：符号没稳，竞赛题的边界条件会成片丢分</td></tr>
+<tr><th>小然</th><td>错在 Q1 顺序、Q2 循环次数——六年级错这两题，通常是「跳着读题」</td><td>进 L3，先做两周「读题拆步骤」；每题先说思路再动手</td><td>不建议走竞赛线：限时卷会把跳读的毛病放大成大面积失分</td></tr>
+<tr><th>小满</th><td>前四题全对，错的全是后四题——二年级识字量影响读题，不是逻辑问题</td><td>按规则只取前四题，判为「可直接进 L2」；后四题等三年级再测</td><td>不建议按 5 分判到 L2 慢班：那是把读题问题当成逻辑问题</td></tr>
+</tbody></table></div>
+<div class="note"><b>读法只有一句：</b>先看错题位置，再看分数。前四题错，是概念问题，往前补一级；后四题错，多是读题问题，别急着降级。分数相同、结论不同，原因就在这里。</div>`;
+
 const body =
   sec({
     kicker: '开始',
@@ -124,6 +147,12 @@ const body =
     h2: '分数不是等级，是起点线索',
     intro: '同一个分数，配不同年级，起点可以差一级。下面的用法是我们在招生咨询里实际用的。',
     content: use,
+  }) +
+  sec({
+    kicker: "三份答卷",
+    h2: "同样 6 分，三个孩子去了三个起点",
+    intro: "分数只说明「对了几题」，不说明「错在哪」。下面三份答卷的得分接近，结论完全不同——差别全在错题的位置。",
+    content: cases,
   });
 
 const faq = [
