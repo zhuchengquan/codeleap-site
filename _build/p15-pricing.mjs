@@ -74,6 +74,20 @@ const pay = `
   </div>
 </div>`;
 
+const bill = `
+<div class="table-wrap"><table class="matrix">
+<thead><tr><th>支出项</th><th>A · 只上正课（L2 线下）</th><th>B · 正课 + 寒假集训（L2 线下）</th><th>C · 竞赛线（L4 线下）</th></tr></thead>
+<tbody>
+<tr><th>课时费（48 课时）</th><td>4,980</td><td>4,980</td><td>7,980</td></tr>
+<tr><th>教材与讲义</th><td>0（含在课时费）</td><td>0</td><td>0</td></tr>
+<tr><th>器材使用</th><td>0（校区借用）</td><td>0（校区借用）</td><td>0；竞赛套件带回家另付押金，可退，按领用单结算</td></tr>
+<tr><th>集训营（自愿）</th><td>—</td><td>1,080</td><td>1,080</td></tr>
+<tr><th>赛事 / 考级报名</th><td>—</td><td>按主办方当期标准代收，凭票据，不加价</td><td>两场，按主办方当期标准代收，凭票据</td></tr>
+<tr><th>补课</th><td>每学年 4 次免费</td><td>同左</td><td>同左</td></tr>
+<tr><th>合计（能确定的）</th><td><b>4,980</b></td><td><b>6,060</b></td><td><b>9,060</b> + 报名费（凭票）</td></tr>
+</tbody></table></div>
+<div class="note"><b>为什么合计里没有报名费：</b>报名费由主办方定、按年度变，我们只代收。宁可给你一个偏保守的数字，也不在账单里塞「预计」「大概」——凡是写不出票据的，都不进这张表。押金同理：能退的钱不算支出，只记在领用单上。</div>`;
+
 const myths = `
 <div class="box">
   <h4>五个最常见的价格误解</h4>
@@ -129,7 +143,7 @@ const body = [
     kicker: '付款',
     h2: '怎么付、开什么票、不含什么',
     intro: '付款方式与发票提前写清；不含的项目也列出来，避免开课后才发现「这个还要另外买」。',
-    content: pay,
+    content: pay + bill,
   }),
   sec({
     kicker: '升阶与续费',
