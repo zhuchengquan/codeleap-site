@@ -77,6 +77,20 @@ const rights = `
   <div class="c"><i class="x">×</i><span><b>不做的事</b>：不拿孩子作品做招生海报、不参加需要转让版权的比赛、不把作品卖给第三方素材库。</span></div>
 </div>`;
 
+const portfolio = `
+<div class="table-wrap"><table class="matrix portfolio">
+<thead><tr><th>这一件</th><th>作品 · 三行简介 · 技术点</th><th>最难的一处（孩子原话）</th><th>家长可以问这一句</th></tr></thead>
+<tbody>
+<tr><th>技术最难</th><td><b>打地鼠</b>（L2 第 32 课）<br>9 个洞随机出地鼠，30 秒内打中计分，打空扣时间。点开始就能玩，鼠标打。最难的是地鼠不会自己消失，我加了 1 秒倒计时。<br><em>克隆体 · 随机数 · 计时变量 · 三档评价</em></td><td>「出来以后不消失——我只写了显示，忘了写等 1 秒再隐藏。」</td><td>为什么地鼠不会一直留在同一个洞？</td></tr>
+<tr><th>自己最满意</th><td><b>智能小夜灯</b>（L2 第 40 课）<br>天黑自动亮，天亮自己灭。遮住传感器就亮，松手就灭。最难的是阈值，我试了 300，也试了 600。<br><em>光敏 A0 · if 判断 · PWM 渐亮</em></td><td>「教室里定 450 刚好，拿回家就不灵，要重新调。」</td><td>为什么家里和教室要用不一样的数？</td></tr>
+<tr><th>改得最多</th><td><b>体感水果切切乐</b>（第 40 课后自选）<br>摄像头识别手的位置，挥手切水果。站远一点，手划过屏幕。最难的是手一挥就切到三个，分数跳得离谱。<br><em>视频侦测 · 列表存水果 · 连击冷却</em></td><td>「加了 0.3 秒冷却，一次挥手只算一个。」</td><td>为什么挥一次只算一个，不算三个？</td></tr>
+</tbody></table></div>
+<style>
+.matrix.portfolio th:first-child{white-space:nowrap}
+.matrix.portfolio td em{display:block;margin-top:6px;font-style:normal;font-size:12px;color:var(--faint)}
+</style>
+<div class="note"><b>作品集不是相册：</b>每件都存三样——能打开的链接、源码、一段 200 字说明。毕业展讲 3 分钟，按「做了什么 / 卡在哪 / 怎么解决」讲，老师不代讲。三件能当场演示的作品，胜过十张截图；示例中的作品与分数为演示口径，真实作品集只对本人与家长开放。</div>`;
+
 const body =
   sec({
     kicker: "编辑器",
@@ -100,6 +114,12 @@ const body =
     kicker: "作品集",
     h2: "每个阶段，只留三件",
     content: showcase,
+  }) +
+  sec({
+    kicker: "填好的样例",
+    h2: "一份作品集，三件长什么样",
+    intro: "「每阶段三件」听上去像规定，填满一遍才知道这三件分别在证明什么：技术上限、自己的偏好、迭代能力。",
+    content: portfolio,
   }) +
   sec({
     kicker: "家庭侧",
