@@ -256,7 +256,52 @@ a{color:inherit;text-decoration:none}
   <div class="c"><i>11</i><span>烧录软件版本是否为课堂统一版本</span></div>
   <div class="c"><i>12</i><span>收纳盒编号与座位号是否一致（丢失可追溯到人）</span></div>
 </div>
-<div class="note"><b>为什么每节课都做：</b>硬件课一半的时间浪费在「线松了」「插反了」。把 12 项验收压进课前 10 分钟，后面的 80 分钟才能真的在写程序。</div></section><section class="sec"><div class="sec-head"><span>使用规范</span><h2>五条动作规范，比讲十遍原理有用</h2></div>
+<div class="note"><b>为什么每节课都做：</b>硬件课一半的时间浪费在「线松了」「插反了」。把 12 项验收压进课前 10 分钟，后面的 80 分钟才能真的在写程序。</div></section><section class="sec"><div class="sec-head"><span>一课实录</span><h2>40 分钟，让一盏灯自己亮</h2><p>L2 硬件模块的收尾课，做的是智能小夜灯。不是照着老师接一遍，而是自己判断「什么时候该亮」。</p></div>
+<div class="table-wrap"><table class="matrix">
+<thead><tr><th>时间</th><th>做什么</th><th>孩子要自己决定的事</th></tr></thead>
+<tbody>
+<tr><th>0–5 分</th><td>12 项验收，取出光敏传感器与 LED</td><td>先自己看哪一根线可疑，而不是先问老师</td></tr>
+<tr><th>5–15 分</th><td>接线：光敏 → A0，LED → D3，共地</td><td>三根线各自去哪，要能对着同伴念出来</td></tr>
+<tr><th>15–25 分</th><td>打开串口，遮住传感器看数字怎么变</td><td>「暗」大概是多少，自己记下一个数</td></tr>
+<tr><th>25–35 分</th><td>写判断：低于阈值点亮，高于阈值熄灭</td><td>阈值定多少，为什么定这个数</td></tr>
+<tr><th>35–40 分</th><td>验收：遮三次、松三次，灯必须跟着变</td><td>不亮时先念一遍自己的判断条件</td></tr>
+</tbody></table></div>
+<div class="table-wrap" style="margin-top:16px"><table class="matrix">
+<thead><tr><th>元件</th><th>接哪里</th><th>三根线怎么走</th><th>接错的典型后果</th></tr></thead>
+<tbody>
+<tr><th>光敏传感器</th><td>模拟口 A0</td><td>VCC → 5V，GND → GND，AO → A0</td><td>接到 DO 只返回 0 或 1，读数不连续，做不出「渐变」</td></tr>
+<tr><th>LED</th><td>数字口 D3</td><td>长脚（正极）→ D3，短脚 → GND，中间串 220Ω</td><td>不串电阻，灯当场烧掉，还可能带走一个引脚</td></tr>
+<tr><th>共地</th><td>扩展板 GND</td><td>传感器与 LED 的 GND 必须回到同一块板</td><td>不共地时读数乱跳、灯一闪一闪</td></tr>
+</tbody></table></div>
+<div class="two" style="margin-top:16px">
+  <div class="box"><h4>程序只有四句话</h4><ul>
+    <li><b>读</b>：把 A0 的读数存进一个变量</li>
+    <li><b>比</b>：拿这个变量和阈值比大小</li>
+    <li><b>做</b>：小于就点亮，大于就熄灭</li>
+    <li><b>等</b>：加 200 毫秒延时，不然灯会抖</li>
+  </ul></div>
+  <div class="box"><h4>验收五条，缺一条不算过</h4><ul>
+    <li>遮住传感器，<b>2 秒内</b>灯亮</li>
+    <li>松开手，<b>2 秒内</b>灯灭</li>
+    <li>连续遮放三次，<b>三次都对</b></li>
+    <li>能说出自己定的阈值是<b>多少、为什么</b></li>
+    <li>能指出哪一根线是信号线、哪一根是地线</li>
+  </ul></div>
+</div>
+<div class="note"><b>为什么阈值让孩子自己定：</b>教室的灯光和家里的不一样，照抄老师的数，回家就不灵。孩子只有自己试过「定 300 太灵敏、定 600 又不亮」，才知道阈值是一个要现场调的参数，而不是一个标准答案。灯亮之后还可以加三件事：用 PWM 做渐亮、加蜂鸣器在完全黑暗时提醒、用亚克力板做个外壳。</div></section><section class="sec"><div class="sec-head"><span>排障</span><h2>接不通的时候，按这张表查</h2><p>硬件课最怕的不是出错，是出错就举手。这八种情况覆盖了课堂上九成的故障。</p></div>
+<div class="table-wrap"><table class="matrix">
+<thead><tr><th>现象</th><th>先查这三处</th><th>大多是什么</th><th>谁来处理</th></tr></thead>
+<tbody>
+<tr><th>串口里一个数字都没有</th><td>USB 是不是数据线 · 串口选没选对 · 波特率是否 9600</td><td>拿了根只能充电的线</td><td>孩子自己换线，换完还不行找助教</td></tr>
+<tr><th>读数一直是 0</th><td>接的是 AO 还是 DO · 传感器有没有插反 · 5V 有没有电</td><td>接错口，或插反了</td><td>断电重接，同伴复核</td></tr>
+<tr><th>读数一直是 1023</th><td>传感器是不是被东西挡住 · 线有没有松 · 分压电阻在不在</td><td>线松了，接触不良</td><td>助教换线</td></tr>
+<tr><th>灯完全不亮</th><td>LED 长短脚 · 有没有串电阻 · 是不是 D3</td><td>长短脚接反</td><td>孩子自己调换，30 秒能好</td></tr>
+<tr><th>灯常亮，怎么遮都不灭</th><td>判断条件里是不是写成了赋值 · 阈值是不是定太高 · 有没有写 else</td><td>把「等于」写成了「赋值」</td><td>主讲带着读一遍那两行</td></tr>
+<tr><th>灯一闪一闪</th><td>有没有加延时 · 阈值是不是正好卡在环境读数上</td><td>阈值和环境值差得太近</td><td>孩子自己把阈值拉开 50</td></tr>
+<tr><th>烧录一直失败</th><td>串口是不是被别的软件占用 · 板子型号 · 驱动</td><td>串口监视器没关</td><td>关掉监视器重烧，仍失败找助教</td></tr>
+<tr><th>一上电就发烫、有焦味</th><td><b>立刻断电，不要再去摸</b> · 不要再上电试</td><td>多半是 VCC 与 GND 短接</td><td>交主讲检查，这属于要登记的情况</td></tr>
+</tbody></table></div>
+<div class="note"><b>这张表的用法：</b>先让孩子自己查前两列，查完仍不通再举手。硬件课最值钱的能力不是接线快，而是「知道先查哪里」——这套顺序和调试代码完全一样：先看最外层（电源、线、口），再看里面的逻辑。</div></section><section class="sec"><div class="sec-head"><span>使用规范</span><h2>五条动作规范，比讲十遍原理有用</h2></div>
 <div class="steps">
   <div class="stp"><span class="k">01</span><div><h4>先断电，再接线</h4><p>任何接线动作前先拔 USB 与电池。<b>带电插拔是烧板子的第一原因</b>，比静电更常见。</p></div></div>
   <div class="stp"><span class="k">02</span><div><h4>摸一下金属再上手</h4><p>冬天穿羽绒服时静电明显，先摸桌腿或接地金属放掉静电，再拿主控板。</p></div></div>
