@@ -135,6 +135,14 @@ a{color:inherit;text-decoration:none}
 .syl-row p{margin:3px 0 0;font-size:12.5px;line-height:1.65;color:var(--muted)}
 .syl-note{margin:12px 2px 0;font-size:12.5px;line-height:1.7;color:var(--faint)}
 @media(max-width:520px){.syl-row{grid-template-columns:36px 1fr;padding:10px 14px}.syl-mod{padding:11px 14px}.syl-mod em{display:none}}
+.mt{width:100%;border-collapse:collapse;margin:14px 0 0;font-size:13.5px;background:var(--glass-2);border:1px solid var(--stroke);border-radius:12px;overflow:hidden}
+.mt th{background:var(--primary-soft);text-align:left;padding:10px 12px;font-size:12.5px;font-weight:600}
+.mt td{padding:11px 12px;border-top:1px solid var(--stroke);vertical-align:top;line-height:1.75;color:var(--muted)}
+.mt td b{color:var(--ink);font-weight:600}
+.mt td em{font-style:normal;color:var(--faint)}
+.mt th:first-child,.mt td:first-child{width:76px;white-space:nowrap}
+.mt-wrap{overflow-x:auto;border-radius:12px}
+@media(max-width:640px){.mt{min-width:600px}}
 </style>
 </style>
 </head>
@@ -266,6 +274,24 @@ a{color:inherit;text-decoration:none}
     <div class="works"><div class="work"><b>OJ 刷题记录与题解集</b><span>一学年 200 题以上，每题附自己的思路复盘</span></div><div class="work"><b>迷宫最短路可视化</b><span>用 BFS 求最短路并把搜索过程逐帧画出来</span></div><div class="work"><b>模拟赛完整题解报告</b><span>按赛场格式写题解，含复杂度分析与易错点</span></div></div>
   </section>
 
+  <section class="sec">
+    <div class="sec-head">
+      <span>第一节</span>
+      <h2 id="ps4b">第一节 90 分钟：先读题，再写代码</h2>
+      <p>竞赛班的第一节课不是语法课。前 25 分钟不给电脑：只发一张 A4 题面，先学会在纸上把题读懂、把样例算对。</p>
+    </div>
+    <div class="mt-wrap"><table class="mt">
+      <tr><th>分钟</th><th>老师说什么、做什么</th><th>孩子做什么</th><th>你能看到的结果</th></tr>
+      <tr><td><b>0–10</b></td><td>发题面（两数之和），不发电脑；要求圈出三样：输入格式、输出格式、数据范围</td><td>圈、划、问「数据范围是什么意思」</td><td>孩子知道题面里哪几句必须遵守</td></tr>
+      <tr><td><b>10–25</b></td><td>手算三个样例，不许问「对不对」，自己先算出答案</td><td>算、对答案、发现自己算错一个</td><td>孩子知道「先算对，再写代码」</td></tr>
+      <tr><td><b>25–35</b></td><td>讲最小框架：头文件、using namespace std、int main、return 0；只讲这四行</td><td>照着敲、编译、看到控制台窗口</td><td>第一次编译通过，没有红字</td></tr>
+      <tr><td><b>35–50</b></td><td>cin 读两个数、cout 输出和</td><td>敲、运行、输入 1 2 得到 3</td><td>第一次「程序按题目要求工作」</td></tr>
+      <tr><td><b>50–65</b></td><td>三种编译错误：少分号、中文标点、变量未定义；要求读出错误里的行号</td><td>修三个错、重新编译</td><td>编译错误能自己定位</td></tr>
+      <tr><td><b>65–80</b></td><td>限时 10 分钟做变式（三数之和），到点即停</td><td>独立读题、写、提交</td><td>第一次体验「限时」的压力</td></tr>
+      <tr><td><b>80–90</b></td><td>讲三个缩写：AC、WA、CE；作业是把今天的题重新提交一次</td><td>看评测结果、改、再交</td><td>你知道他卡在「读题」还是「实现」</td></tr>
+    </table></div>
+    <div class="blocks"><div class="blk"><h3><span class="n">注意</span>为什么第一节就限时</h3><p>CSP 的第一轮是笔试、第二轮是机试，两场都在限时里读题。限时不是制造压力，是让「读题慢」这个问题在第一节就暴露出来，而不是等到赛前两个月。</p></div></div>
+  </section>
     <section class="sec">
     <div class="sec-head">
       <span>课堂实录</span>

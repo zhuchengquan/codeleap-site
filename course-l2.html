@@ -135,6 +135,14 @@ a{color:inherit;text-decoration:none}
 .syl-row p{margin:3px 0 0;font-size:12.5px;line-height:1.65;color:var(--muted)}
 .syl-note{margin:12px 2px 0;font-size:12.5px;line-height:1.7;color:var(--faint)}
 @media(max-width:520px){.syl-row{grid-template-columns:36px 1fr;padding:10px 14px}.syl-mod{padding:11px 14px}.syl-mod em{display:none}}
+.mt{width:100%;border-collapse:collapse;margin:14px 0 0;font-size:13.5px;background:var(--glass-2);border:1px solid var(--stroke);border-radius:12px;overflow:hidden}
+.mt th{background:var(--primary-soft);text-align:left;padding:10px 12px;font-size:12.5px;font-weight:600}
+.mt td{padding:11px 12px;border-top:1px solid var(--stroke);vertical-align:top;line-height:1.75;color:var(--muted)}
+.mt td b{color:var(--ink);font-weight:600}
+.mt td em{font-style:normal;color:var(--faint)}
+.mt th:first-child,.mt td:first-child{width:76px;white-space:nowrap}
+.mt-wrap{overflow-x:auto;border-radius:12px}
+@media(max-width:640px){.mt{min-width:600px}}
 </style>
 </style>
 </head>
@@ -266,6 +274,24 @@ a{color:inherit;text-decoration:none}
     <div class="works"><div class="work"><b>体感水果切切乐</b><span>用摄像头识别手部位置，挥手切水果并计分</span></div><div class="work"><b>打地鼠与弹球对战</b><span>克隆体控制、随机出洞、双人对战计分</span></div><div class="work"><b>智能感应小夜灯（硬件）</b><span>光敏传感器 + 灯的联动，做出实物</span></div></div>
   </section>
 
+  <section class="sec">
+    <div class="sec-head">
+      <span>第一节</span>
+      <h2 id="ps4b">第一节 90 分钟：变量是「一个盒子」</h2>
+      <p>第一次接触变量，不讲定义。先让分数真的加上去，再让他自己踩一次「两个角色共用一个变量」的坑。</p>
+    </div>
+    <div class="mt-wrap"><table class="mt">
+      <tr><th>分钟</th><th>老师说什么、做什么</th><th>孩子做什么</th><th>你能看到的结果</th></tr>
+      <tr><td><b>0–10</b></td><td>「上节课让猫走 20 步，现在走 100 步，你打算怎么改？」不催答案，等他自己说「复制 5 遍」还是「改数字」</td><td>打开上次的作品，试着改数字</td><td>孩子自己发现：改一个数字比复制五遍快</td></tr>
+      <tr><td><b>10–25</b></td><td>拿一个纸盒，外面写「分数」，里面放一张写 0 的卡片；「加 1 分」就是把卡片换成 1</td><td>换卡片、读数字、把盒子传给同桌</td><td>变量在手上是「能换内容的盒子」</td></tr>
+      <tr><td><b>25–40</b></td><td>上机只教三个动作：新建变量「分数」、设为 0、勾选在舞台显示</td><td>点绿旗，看舞台角落出现 0</td><td>屏幕上第一次出现「会变的数」</td></tr>
+      <tr><td><b>40–55</b></td><td>「碰到苹果就加 1 分。」只给积木位置，不讲参数含义</td><td>拼积木、撞苹果、看数字跳</td><td>孩子第一次让「规则改变数字」</td></tr>
+      <tr><td><b>55–70</b></td><td>故意复制一个苹果：两个克隆体都加分，分数一次跳 2。「为什么跳了 2？」先不解释</td><td>发现异常、猜原因、尝试改</td><td>孩子第一次撞上「共用变量」</td></tr>
+      <tr><td><b>70–80</b></td><td>让他说一句：「这个分数是每个苹果自己的，还是大家共用的？」老师只补一个词</td><td>说一句话，改一次再试</td><td>这句话会在第 33 课再接硬件时再用一次</td></tr>
+      <tr><td><b>80–90</b></td><td>收尾：保存文件；作业把加分改成加 2，并记一行「改前 1、改后 2」</td><td>保存、在本子上记一行</td><td>你能看到「改一处、记一处」的习惯</td></tr>
+    </table></div>
+    <div class="blocks"><div class="blk"><h3><span class="n">注意</span>为什么不先讲「变量是内存地址」</h3><p>八到十岁的孩子记不住地址，但记得住盒子。盒子这个比喻能撑到第 20 课讲列表，那时再换成「一排盒子」，不需要推翻重讲。</p></div></div>
+  </section>
     <section class="sec">
     <div class="sec-head">
       <span>课堂实录</span>

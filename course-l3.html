@@ -135,6 +135,14 @@ a{color:inherit;text-decoration:none}
 .syl-row p{margin:3px 0 0;font-size:12.5px;line-height:1.65;color:var(--muted)}
 .syl-note{margin:12px 2px 0;font-size:12.5px;line-height:1.7;color:var(--faint)}
 @media(max-width:520px){.syl-row{grid-template-columns:36px 1fr;padding:10px 14px}.syl-mod{padding:11px 14px}.syl-mod em{display:none}}
+.mt{width:100%;border-collapse:collapse;margin:14px 0 0;font-size:13.5px;background:var(--glass-2);border:1px solid var(--stroke);border-radius:12px;overflow:hidden}
+.mt th{background:var(--primary-soft);text-align:left;padding:10px 12px;font-size:12.5px;font-weight:600}
+.mt td{padding:11px 12px;border-top:1px solid var(--stroke);vertical-align:top;line-height:1.75;color:var(--muted)}
+.mt td b{color:var(--ink);font-weight:600}
+.mt td em{font-style:normal;color:var(--faint)}
+.mt th:first-child,.mt td:first-child{width:76px;white-space:nowrap}
+.mt-wrap{overflow-x:auto;border-radius:12px}
+@media(max-width:640px){.mt{min-width:600px}}
 </style>
 </style>
 </head>
@@ -266,6 +274,24 @@ a{color:inherit;text-decoration:none}
     <div class="works"><div class="work"><b>海龟绘图：分形与图案</b><span>用递归画出分形树与螺旋，理解「自己调用自己」</span></div><div class="work"><b>猜数字与文字冒险游戏</b><span>输入输出、随机数、多分支剧情</span></div><div class="work"><b>班级成绩统计小工具</b><span>读文件、算平均分与排名，输出成表格</span></div></div>
   </section>
 
+  <section class="sec">
+    <div class="sec-head">
+      <span>第一节</span>
+      <h2 id="ps4b">第一节 90 分钟：先学会看报错</h2>
+      <p>从拖积木到敲键盘，第一节课最大的坎不是语法，是屏幕上突然出现一段红字。这节课只练一件事：读最后一行。</p>
+    </div>
+    <div class="mt-wrap"><table class="mt">
+      <tr><th>分钟</th><th>老师说什么、做什么</th><th>孩子做什么</th><th>你能看到的结果</th></tr>
+      <tr><td><b>0–10</b></td><td>打开编辑器，只敲一行 print("你好")，运行</td><td>敲、运行、看到输出</td><td>第一次「我打的字变成了结果」</td></tr>
+      <tr><td><b>10–25</b></td><td>故意写错三种：中文引号、少右括号、缩进多一个空格；每错一次先不修，只读最后一行</td><td>读报错、圈出文件名与行号</td><td>孩子知道红字里有「第几行」</td></tr>
+      <tr><td><b>25–35</b></td><td>讲一条规矩：先看最后一行，再看行号；修完三个错再运行</td><td>自己修、再运行</td><td>三个错都能自己修掉</td></tr>
+      <tr><td><b>35–50</b></td><td>变量与输入：name = input()，print("你好，" + name)</td><td>输入自己的名字，看输出</td><td>程序第一次「回应他」</td></tr>
+      <tr><td><b>50–65</b></td><td>埋一个坑：input 拿到的是文字，age + 1 会报错；让他 print(type(age)) 自己看</td><td>看到 class 'str'，尝试 int()</td><td>类型这件事，用报错教比用嘴讲快</td></tr>
+      <tr><td><b>65–80</b></td><td>小任务：三行猜数字（随机数、输入、if）</td><td>写三行、跑五次</td><td>第一次做出「能玩」的东西</td></tr>
+      <tr><td><b>80–90</b></td><td>保存与命名：L3-12-猜数字.py；作业是让程序提示「太大了 / 太小了」</td><td>保存、复制到作业文件夹</td><td>你收到一份能双击运行的文件</td></tr>
+    </table></div>
+    <div class="blocks"><div class="blk"><h3><span class="n">注意</span>第一节课为什么不追求「写对」</h3><p>这节课的产出不是一段正确的程序，是「看到红字不慌」的反应。前三次课允许大量报错，老师只在孩子读不出最后一行时接手。</p></div></div>
+  </section>
     <section class="sec">
     <div class="sec-head">
       <span>课堂实录</span>
