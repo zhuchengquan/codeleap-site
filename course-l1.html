@@ -135,6 +135,14 @@ a{color:inherit;text-decoration:none}
 .syl-row p{margin:3px 0 0;font-size:12.5px;line-height:1.65;color:var(--muted)}
 .syl-note{margin:12px 2px 0;font-size:12.5px;line-height:1.7;color:var(--faint)}
 @media(max-width:520px){.syl-row{grid-template-columns:36px 1fr;padding:10px 14px}.syl-mod{padding:11px 14px}.syl-mod em{display:none}}
+.mt{width:100%;border-collapse:collapse;margin:14px 0 0;font-size:13.5px;background:var(--glass-2);border:1px solid var(--stroke);border-radius:12px;overflow:hidden}
+.mt th{background:var(--primary-soft);text-align:left;padding:10px 12px;font-size:12.5px;font-weight:600}
+.mt td{padding:11px 12px;border-top:1px solid var(--stroke);vertical-align:top;line-height:1.75;color:var(--muted)}
+.mt td b{color:var(--ink);font-weight:600}
+.mt td em{font-style:normal;color:var(--faint)}
+.mt th:first-child,.mt td:first-child{width:76px;white-space:nowrap}
+.mt-wrap{overflow-x:auto;border-radius:12px}
+@media(max-width:640px){.mt{min-width:600px}}
 </style>
 </style>
 </head>
@@ -266,6 +274,24 @@ a{color:inherit;text-decoration:none}
     <div class="works"><div class="work"><b>会讲故事的动画短片</b><span>三个角色、四幕剧情，用广播控制出场顺序</span></div><div class="work"><b>迷宫探险小游戏</b><span>方向键控制角色，碰到墙就退回起点</span></div><div class="work"><b>像素画板与电子贺卡</b><span>自己画的点阵图，配上录音和音乐</span></div></div>
   </section>
 
+  <section class="sec">
+    <div class="sec-head">
+      <span>第一节</span>
+      <h2 id="ps4b">开课第一节，90 分钟里发生什么</h2>
+      <p>第一次课不上语法，也不急着碰电脑。前 40 分钟全在纸上和身体上，目的是让孩子先相信「我能把它拆成步骤」。</p>
+    </div>
+    <div class="mt-wrap"><table class="mt">
+      <tr><th>分钟</th><th>老师说什么、做什么</th><th>孩子做什么</th><th>你能看到的结果</th></tr>
+      <tr><td><b>0–10</b></td><td>「今天不写代码，先玩两个游戏。」发纸卡，讲三条约定：举手、不碰别人的电脑、错了不用擦</td><td>认座位、拿纸卡、把名字写在卡片背面</td><td>孩子知道这节课不会「考」他</td></tr>
+      <tr><td><b>10–25</b></td><td>把「起床」的 6 张步骤卡打乱：「你排给我看，我照着做。」老师严格照卡执行——卡上写「刷牙」没写「挤牙膏」，就干刷</td><td>排序、被逗笑、发现少了一步就补一张</td><td>孩子第一次体会「机器只做你写的」</td></tr>
+      <tr><td><b>25–40</b></td><td>身体循环：「原地跳，重复 3 次。」「再重复 5 次。」「如果重复 100 次呢？」让孩子自己喊停</td><td>跳、数、笑；有人喊「太累了」</td><td>孩子知道循环是「省力气」的工具，不是新知识</td></tr>
+      <tr><td><b>40–55</b></td><td>开电脑：「让小猫走 10 步。」只教两个积木：移动、等待</td><td>拖积木、点绿旗、看猫走；有人走反方向</td><td>屏幕上第一次出现「我让它动」</td></tr>
+      <tr><td><b>55–75</b></td><td>加一条规则：「碰到边缘就反弹。」不提「如果」，先让孩子试，撞墙了再给判断积木</td><td>试错 3–5 次，自己找到「碰到边缘」这个条件</td><td>孩子第一次自己调通一个「规则」</td></tr>
+      <tr><td><b>75–85</b></td><td>「站起来看两台电脑，说一句你改了什么。」老师只记，不评价好坏</td><td>看别人的屏幕，说一句具体的改动</td><td>孩子能把「我做了什么」说出口</td></tr>
+      <tr><td><b>85–90</b></td><td>收尾：作业一句话（回家让猫走 20 步）、家长一句话（今天他独立调通了什么）</td><td>关电脑、把纸卡收进文件袋</td><td>你当晚能收到一条具体到动作的报告</td></tr>
+    </table></div>
+    <div class="blocks"><div class="blk"><h3><span class="n">注意</span>第一节为什么不先讲「什么是编程」</h3><p>讲定义对八岁的孩子没有用。让他先经历「我说的话被严格照做」，再经历「我漏了一步所以失败了」，概念才有落点。定义留到第三次课，用他自己的作品来解释。</p></div></div>
+  </section>
     <section class="sec">
     <div class="sec-head">
       <span>课堂实录</span>
