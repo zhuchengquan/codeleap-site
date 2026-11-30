@@ -292,7 +292,25 @@ a{color:inherit;text-decoration:none}
     </table></div>
     <div class="blocks"><div class="blk"><h3><span class="n">注意</span>为什么第一节就限时</h3><p>CSP 的第一轮是笔试、第二轮是机试，两场都在限时里读题。限时不是制造压力，是让「读题慢」这个问题在第一节就暴露出来，而不是等到赛前两个月。</p></div></div>
   </section>
-    <section class="sec">
+      <section class="sec">
+    <div class="sec-head">
+      <span>模拟赛</span>
+      <h2 id="ps4c">一张模拟赛成绩单：210 分里，90 分是「该拿没拿」</h2>
+      <p>第 40–41 课有两场 CSP-J 规则模拟赛，4 题、3.5 小时、满分 400。这是其中一场的原样成绩，四个孩子的分差比家长想的小。</p>
+    </div>
+    <div class="tbl"><table>
+      <tr><th style="width:52px">题号</th><th style="width:210px">题目</th><th style="width:58px">满分</th><th style="width:58px">得分</th><th style="width:84px">时间</th><th>丢分原因</th></tr>
+      <tr><td><b>T1</b></td><td>统计成绩分布（数组计数）</td><td style="white-space:nowrap">100</td><td style="white-space:nowrap"><b>100</b></td><td style="white-space:nowrap">25 分钟</td><td>—</td></tr>
+      <tr><td><b>T2</b></td><td>区间求和（n ≤ 10⁵）</td><td style="white-space:nowrap">100</td><td style="white-space:nowrap"><b>70</b></td><td style="white-space:nowrap">60 分钟</td><td>只会暴力，n 大时超时，10 个点过了 7 个</td></tr>
+      <tr><td><b>T3</b></td><td>迷宫最短路（BFS）</td><td style="white-space:nowrap">100</td><td style="white-space:nowrap"><b>40</b></td><td style="white-space:nowrap">55 分钟</td><td>写了 DFS 求最短路，答案错但小数据能过</td></tr>
+      <tr><td><b>T4</b></td><td>分组方案数（递推）</td><td style="white-space:nowrap">100</td><td><b>0</b></td><td style="white-space:nowrap">25 分钟</td><td>读完题没思路，剩下的时间全用来检查前两题</td></tr>
+      <tr><td colspan="2"><b>总分</b></td><td style="white-space:nowrap"><b>400</b></td><td style="white-space:nowrap"><b>210</b></td><td style="white-space:nowrap">165 分钟</td><td>余 45 分钟，全部用于 T2 调暴力</td></tr>
+    </table></div>
+    <p>这份成绩单最值得看的不是 210，而是<b>这 210 是怎么来的</b>：T1 稳、T2 拿了七成、T3 靠小数据骗到四成、T4 放弃。同样的水平，如果 T2 会用前缀和、T3 知道 BFS 求最短路，这一场就是 300 分——<b>差的 90 分不是智力，是两个知识点和一个策略。</b></p>
+    <p>所以赛后复盘我们只问四个问题，逐个写在纸上：<b>一是哪道题该拿满分却没拿到</b>（T2）；<b>二是哪道题用了错的方法但拿了部分分</b>（T3 的 DFS）；<b>三是哪道题根本不该在考场上碰</b>（T4，该先写 20 分暴力再走）；<b>四是时间花在哪最亏</b>（45 分钟反复调 T2 的暴力，其实该去补 T3 的最短路）。四个问题答完，下一场的策略就出来了：<b>T1 20 分钟交、T2 上前缀和、T3 先写暴力再想 BFS、T4 至少交一版 20 分。</b></p>
+    <p>同一个班的另外三个孩子分别拿了 140、185、260。分差几乎都能用同一句话解释：<b>谁能在 3.5 小时里，把会做的题一分不丢。</b>这也是 L4 阶段真正在练的东西——不是会不会写算法，是能不能在限时里稳定交付。</p>
+  </section>
+<section class="sec">
     <div class="sec-head">
       <span>课堂实录</span>
       <h2 id="ps4">这一级到底练什么：三个课堂片段</h2>
