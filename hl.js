@@ -16,6 +16,7 @@
     + '.code .k{color:#ff8a4c;font-weight:600}.code .s{color:#7ee787}.code .c{color:#7d93ad;font-style:italic}'
     + '.code .n{color:#ffd166}.code .f{color:#79c0ff}.code .o{color:#d2a8ff}.code .b{color:#56d4dd;font-weight:600}'
     + '.code .is-bad .ct{color:#ffd9cb}'
+    + '.code.is-q{margin:10px 0;border-radius:10px;box-shadow:none}.code.is-q .code-bd{padding:6px 0;font-size:12.8px;line-height:1.8}.code.is-q .ln{flex-basis:30px;font-size:10.5px;color:#42566f}'
     + '[data-theme="dark"] .code{border-color:rgba(255,255,255,.10);box-shadow:0 14px 34px rgba(0,0,0,.42)}'
     + '@media(max-width:520px){.code .code-bd{font-size:11.8px}.code .ln{flex-basis:32px;padding-right:8px}}';
 
@@ -77,13 +78,14 @@
   }
 
   function render(pre) {
-    var lang = (pre.getAttribute('data-lang') || 'text').toLowerCase();
+    var compact = pre.className.indexOf('qcode') >= 0;
+    var lang = (pre.getAttribute('data-lang') || (compact ? 'py' : 'text')).toLowerCase();
     if (lang === 'python') lang = 'py';
     if (lang === 'c++' || lang === 'c') lang = 'cpp';
     var raw = pre.textContent.replace(/\t/g, '    ').replace(/\r/g, '');
     var lines = raw.replace(/^\n+|\n+$/g, '').split('\n');
     var bad = (pre.getAttribute('data-bad') || '').split(',').map(function (x) { return parseInt(x, 10); });
-    var title = pre.getAttribute('data-title') || (lang === 'py' ? 'Python 3' : lang === 'cpp' ? 'C++17' : '');
+    var title = compact ? '' : (pre.getAttribute('data-title') || (lang === 'py' ? 'Python 3' : lang === 'cpp' ? 'C++17' : ''));
     var body = '';
     for (var i = 0; i < lines.length; i++) {
       var no = i + 1;
@@ -91,9 +93,9 @@
       body += '<div class="cl' + (isBad ? ' is-bad' : '') + '"><span class="ln">' + no + '</span><span class="ct">'
         + (lang === 'text' ? esc(lines[i]) : tokenize(lines[i], lang)) + '</span></div>';
     }
-    var hd = '<div class="code-hd"><i></i><i></i><i></i><span>' + esc(title) + '</span></div>';
+    var hd = compact ? '' : '<div class="code-hd"><i></i><i></i><i></i><span>' + esc(title) + '</span></div>';
     var box = document.createElement('div');
-    box.className = 'code';
+    box.className = compact ? 'code is-q' : 'code';
     box.innerHTML = hd + '<div class="code-bd">' + body + '</div>';
     pre.parentNode.replaceChild(box, pre);
   }
@@ -102,7 +104,7 @@
     var st = document.createElement('style');
     st.textContent = CSS;
     document.head.appendChild(st);
-    var list = document.querySelectorAll('pre.code');
+    var list = document.querySelectorAll('pre.code,pre.qcode');
     for (var i = 0; i < list.length; i++) render(list[i]);
   }
 

@@ -156,6 +156,7 @@ a{color:inherit;text-decoration:none}
 .finder .red .warn{margin-top:12px;padding:10px 13px;border-radius:9px;background:var(--accent-soft);border-left:3px solid var(--accent);font-size:12.5px;line-height:1.8;color:var(--muted)}
 .finder .red .sums{display:flex;flex-wrap:wrap;gap:22px;margin-top:14px}
 .finder .qcode{margin:8px 0 0;padding:10px 12px;border-radius:8px;background:var(--glass);border:1px solid var(--stroke-2);font-family:var(--font-mono);font-size:12.5px;line-height:1.7;overflow-x:auto;white-space:pre}
+.finder .qcode .k{color:#b45309;font-weight:600}.finder .qcode .b{color:#0f766e;font-weight:600}.finder .qcode .s{color:#0f766e}.finder .qcode .n{color:#2563eb}.finder .qcode .o{color:#9333ea}.finder .qcode .f{color:#7c3aed}
 .finder .sub{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:6px}
 .finder .sub>button{padding:10px 20px;border-radius:999px;border:1px solid var(--primary);background:var(--primary);color:#fff;font-family:inherit;font-size:13.5px;font-weight:600;cursor:pointer}
 .finder .sub>button:disabled{opacity:.4;cursor:not-allowed}

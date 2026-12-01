@@ -37,10 +37,10 @@ const tool = `
   </div>
   <div class="q" data-q="q5">
     <b><i>05</i>这段程序跑完，屏幕上会显示什么？</b>
-    <pre class="qcode">n = 0
-for i in range(4):
-    n = n + 2
-print(n)</pre>
+    <pre class="qcode">n = <span style="color:#2563eb">0</span>
+<span style="color:#b45309;font-weight:600">for</span> i <span style="color:#b45309;font-weight:600">in</span> <span style="color:#0f766e">range</span>(<span style="color:#2563eb">4</span>):
+    n = n <span style="color:#9333ea">+</span> <span style="color:#2563eb">2</span>
+<span style="color:#0f766e">print</span>(n)</pre>
     <div class="opts">
       <button class="opt" type="button" data-v="A">2</button>
       <button class="opt" type="button" data-v="B">4</button>
