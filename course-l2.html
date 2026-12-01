@@ -307,7 +307,26 @@ a{color:inherit;text-decoration:none}
       <tr><td><b>5</b></td><td>写「亮一秒、灭一秒」</td><td>灯开始闪</td><td>只亮不闪：<code>delay</code> 写在循环外；闪得不对：看延时单位是毫秒</td></tr>
     </table></div>
     <p>一个孩子的真实 40 分钟：<b>前 12 分钟</b>一直在换线，因为板上的灯不亮，最后发现是线只供电；<b>第 18 分钟</b>上传报错，原因是另一个窗口占着串口；<b>第 26 分钟</b>灯接反，长脚插到了负极；<b>第 33 分钟</b>灯亮了但不闪，<code>delay</code> 写在循环外面；<b>第 38 分钟</b>终于闪起来，他自己说了一句「原来不是板子坏，是我没说清楚」。</p>
-    <p>这节课我们不追求做出什么作品，只要求一件事：<b>把五个坑按顺序走一遍，并记住排查顺序</b>。因为后面 15 节课每次接新传感器，都是这五步的重复——先看供电，再看端口，再看程序，最后才怀疑元件。</p>
+        <p style="margin-top:20px"><b>「灯亮了但不闪」，代码通常是这两种：</b></p>
+    <pre class="code" data-lang="cpp" data-title="Arduino C++ · 只闪一下（delay 写在 setup 里）" data-bad="4,8">void setup() {
+    pinMode(13, OUTPUT);
+    digitalWrite(13, HIGH);
+    delay(1000);              // 只执行一次
+    digitalWrite(13, LOW);
+}
+void loop() {
+    // 空的：所以灯只闪一下就再也不动了
+}</pre>
+    <pre class="code" data-lang="cpp" data-title="Arduino C++ · 一直闪（把动作放进 loop）">void setup() {
+    pinMode(13, OUTPUT);
+}
+void loop() {
+    digitalWrite(13, HIGH);
+    delay(1000);              // 亮 1 秒
+    digitalWrite(13, LOW);
+    delay(1000);              // 灭 1 秒，然后 loop 重新开始
+}</pre>
+    <p>差别只在「动作放在哪个函数里」：<code>setup()</code> 上电只跑一次，<code>loop()</code> 会一直重复。孩子第一次理解这件事，通常就是盯着一个亮着不动的灯，听老师说一句「你把它放到 loop 里试试」。</p><p>这节课我们不追求做出什么作品，只要求一件事：<b>把五个坑按顺序走一遍，并记住排查顺序</b>。因为后面 15 节课每次接新传感器，都是这五步的重复——先看供电，再看端口，再看程序，最后才怀疑元件。</p>
     <p>顺带说清家长最关心的事故：<b>接反会不会烧板？</b>会，但概率比想象的低，因为扩展板有过流保护。我们的口径是：第一次烧坏免赔，第二次按器材单价格赔（主控板 168 元），第三次起由家长承担并建议先上线上仿真课练手。这套口径写在器材页，不是现场才说。</p>
   </section>
 <section class="sec">
@@ -463,6 +482,7 @@ a{color:inherit;text-decoration:none}
 })();
 </script>
 <!-- /cl-ss:tail -->
+<script src="hl.js" defer></script>
 </body>
 </html>
 

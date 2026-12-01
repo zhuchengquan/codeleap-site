@@ -155,7 +155,14 @@ a{color:inherit;text-decoration:none}
 <li><b>循环边界。</b><span><code>for i in range(1, n)</code> 少跑一次，或者 <code>range(n)</code> 从 0 开始导致输出数量对不上。差一位，整题零分。</span></li>
 <li><b>变量名随手写。</b><span><code>a</code>、<code>b</code>、<code>x</code> 混着用，写到第三行自己都分不清哪个是累加器，改错时越改越乱。</span></li>
 </ul>
-<p>注意这四条都不是知识点问题，是<b>规范和习惯</b>问题。所以我们备考时不比刷题量，改做「格式训练」：同一道题，要求孩子先抄一遍题目里的输入输出描述，再动手写代码，写完对照着念一遍自己的输出。</p>
+<p style="margin-top:18px"><b>「输入读错」长什么样，两段代码并排放就清楚了：</b></p>
+<pre class="code" data-lang="py" data-title="Python 3 · 错法：两次 input() 读一行里的两个数" data-bad="1,2,3">a = input()       # 读到「3 5」这一整行
+b = input()       # 程序停在这里，等孩子再输一行
+print(a + b)      # 就算补输一行，a 也是 "3 5"，拼出来不是 8</pre>
+<pre class="code" data-lang="py" data-title="Python 3 · 对法：一次读一行，拆开再转数字">a, b = input().split()      # 先按空格拆成两段
+a, b = int(a), int(b)      # 再各自转成整数
+print(a + b)               # 输入「3 5」，输出 8</pre>
+<p>很多孩子不是不会加法，是不知道「一行里有两个数」这件事要自己拆。改法只有一个：<b>把题目里的每个样例输入原样敲进去跑一遍</b>，卡住的地方就是他要学的地方。</p><p>注意这四条都不是知识点问题，是<b>规范和习惯</b>问题。所以我们备考时不比刷题量，改做「格式训练」：同一道题，要求孩子先抄一遍题目里的输入输出描述，再动手写代码，写完对照着念一遍自己的输出。</p>
 <h2 id="ps3">三、两周节奏：每周两次课，每天在家 20 分钟</h2>
 <div class="tbl"><table>
 <tr><th>时间</th><th>做什么</th><th>这一段的验收标准</th></tr>
@@ -288,6 +295,7 @@ a{color:inherit;text-decoration:none}
 })();
 </script>
 <!-- /cl-ss:tail -->
+<script src="hl.js" defer></script>
 </body>
 </html>
 
