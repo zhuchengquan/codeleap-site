@@ -284,24 +284,22 @@ a{color:inherit;text-decoration:none}
       <p>作业不是「交了就过」。这一课交上来 6 份，5 份都有同一个问题——把 <code>sum</code> 当变量名。下面是其中一份的完整批改过程。</p>
     </div>
     <p><b>题目原文：</b>输入一组整数成绩（用空格隔开），输出这组成绩的平均分，保留一位小数。例如输入 <code>88 76 95 61</code>，输出「平均分：80.0」。</p>
-    <p class="hw-cap">孩子交上来的版本（第 2 版，12 行）</p>
-    <div class="hw">scores = [88, 76, 95, 61]
+    <pre class="code" data-lang="py" data-title="Python 3 · 第 2 版（孩子交上来）" data-bad="4,8,9">scores = [88, 76, 95, 61]
 n = len(scores)
 
-<span class="bad">sum = 0</span>                      <span class="cm"># 批注 1</span>
+sum = 0                      # 批注 1
 for i in range(n):
     sum = sum + scores[i]
 
-<span class="bad">avg = sum // n</span>                 <span class="cm"># 批注 2</span>
-<span class="bad">print(avg)</span>                     <span class="cm"># 批注 3</span></div>
+avg = sum // n               # 批注 2
+print(avg)                   # 批注 3</pre>
     <p><b>三条批注，全部写在代码右边，一个字没替他改：</b></p>
     <ul>
       <li><b>批注 1（第 4 行）</b>：<code>sum</code> 是 Python 自带的函数名，你把它当变量用了。后面如果真要用 <code>sum()</code>，它会报「int 不可调用」。<span>换一个名字，并说明为什么原来那个不行。</span></li>
       <li><b>批注 2（第 8 行）</b>：<code>//</code> 是整除，80.0 会变成 80。题目要一位小数，你交的这份四舍五入后正好是整数，所以测试点全过了——<b>但你的代码在 88 76 95 62 这组数据上会错。</b><span>用这组数据自己跑一遍。</span></li>
-      <li><b>批注 3（第 10 行）</b>：输出少了「平均分：」四个字和冒号。机器判题不看人情，这一行会整题零分。<span>把题目里的输出格式抄在代码上面，写完念一遍。</span></li>
+      <li><b>批注 3（第 9 行）</b>：输出少了「平均分：」四个字和冒号。机器判题不看人情，这一行会整题零分。<span>把题目里的输出格式抄在代码上面，写完念一遍。</span></li>
     </ul>
-    <p class="hw-cap">孩子自己改完的版本（第 3 版，第 2 天课前提交）</p>
-    <div class="hw">scores = [88, 76, 95, 62]
+    <pre class="code" data-lang="py" data-title="Python 3 · 第 3 版（第 2 天课前自己改完）">scores = [88, 76, 95, 62]
 n = len(scores)
 
 total = 0
@@ -309,7 +307,7 @@ for i in range(n):
     total = total + scores[i]
 
 avg = total / n
-print(f"平均分：{avg:.1f}")</div>
+print(f"平均分：{avg:.1f}")</pre>
     <p>他自己加的一句话写在作业本上：「<b>sum 是别人已经用掉的名字，我不能抢</b>」——这句话比改对代码更值钱。</p>
     <p>我们的批改只有三条口径，全站统一：<b>一是每份作业最多标三处</b>，标多了孩子只会看红字不看代码；<b>二是不代改</b>，改由孩子自己在下次课前完成；<b>三是批注只写「这一行为什么会错」，不写「错了」</b>——「错了」是结论，「为什么」才是他下次能用的东西。</p>
   </section>
@@ -484,6 +482,7 @@ print(f"平均分：{avg:.1f}")</div>
 })();
 </script>
 <!-- /cl-ss:tail -->
+<script src="hl.js" defer></script>
 </body>
 </html>
 

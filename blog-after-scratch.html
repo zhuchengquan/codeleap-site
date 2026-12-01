@@ -179,7 +179,27 @@ a{color:inherit;text-decoration:none}
 <tr><td style="white-space:nowrap"><b>第 6 周</b></td><td>独立写猜数字：随机数、循环、判断、次数限制</td><td>不看讲义重写一遍</td><td>25 行左右，能独立跑通并自己加一条提示</td></tr>
 </table></div>
 <p>一个孩子的真实六周记录，可以对着看进度：<b>第 1 周</b>抄 6 行错 3 处（分号写成中文、引号少一个、缩进用了 Tab）；<b>第 2 周</b>缩进报错四次，第五次自己发现了；<b>第 3 周</b>第一次主动说「最后一行说我没定义，那就是名字错了」；<b>第 4 周</b>打印 1 到 10 少打一个 10，自己改成 11；<b>第 5 周</b>把「碰到边缘就反弹」翻成两行 <code>if</code>，方向写反，试了三次才对；<b>第 6 周</b>猜数字写了 27 行，第一次运行就通，自己加了「还剩几次」。</p>
-<p>要提醒的是<b>第 3 周最容易掉队</b>。这一周几乎不产出新东西，全是看报错、改错，孩子会觉得「没意思」。我们的处理是把它做成游戏：老师给三段坏代码，谁先说出错在哪谁先下课。撑过这一周，后面三周会顺很多。</p>
+<p style="margin-top:20px"><b>第 6 周那份 27 行，去掉注释和空行，核心就是这 17 行：</b></p>
+<pre class="code" data-lang="py" data-title="Python 3 · 猜数字（第 6 周独立完成版）">import random
+
+answer = random.randint(1, 100)
+left = 5
+print("猜一个 1 到 100 的数，你有 5 次机会")
+
+while left > 0:
+    guess = int(input("你猜："))
+    if guess == answer:
+        print("对了！")
+        break
+    elif guess > answer:
+        print("大了")
+    else:
+        print("小了")
+    left = left - 1
+
+if left == 0:
+    print("没猜中，答案是", answer)</pre>
+<p>这 17 行里有五个概念：<b>引入库、变量、循环、条件分支、跳出循环</b>。能独立写出来，L2 转 L3 这一关就算过了；写不出来，八成卡在 <code>int(input())</code>——忘了把输入转成数字，比较时永远不相等。</p><p>要提醒的是<b>第 3 周最容易掉队</b>。这一周几乎不产出新东西，全是看报错、改错，孩子会觉得「没意思」。我们的处理是把它做成游戏：老师给三段坏代码，谁先说出错在哪谁先下课。撑过这一周，后面三周会顺很多。</p>
 <h2 id="ps6">七、四条常见误判</h2>
 <p>转轨这件事上，家长和孩子的判断经常被四个印象带偏，逐条拆开说。</p>
 <ul>
@@ -284,6 +304,7 @@ a{color:inherit;text-decoration:none}
 })();
 </script>
 <!-- /cl-ss:tail -->
+<script src="hl.js" defer></script>
 </body>
 </html>
 
