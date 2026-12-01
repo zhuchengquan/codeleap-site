@@ -55,7 +55,19 @@ const maintain = `
   <k>正常损耗</k><v>杜邦线、螺丝、结构件属于正常损耗，<b>不向家长收费</b></v>
   <k>人为损坏</k><v>反插烧板、带电短接、丢失套件，按成本价 60% 收取，首次可免</v>
   <k>自然老化</k><v>电池鼓包、传感器漂移，机构承担更换</v>
-</div>`;
+</div>
+<p style="margin-top:22px"><b>一间 6 人教室的设备账：买什么、多久换、四年各换几次</b></p>
+<div class="table-wrap"><table class="matrix">
+<thead><tr><th>类别</th><th>数量</th><th>单价</th><th>更换周期</th><th>四年内要换几次</th></tr></thead>
+<tbody>
+<tr><th>学员笔记本</th><td>8 台（含 2 台备用）</td><td>4,800 元</td><td>4 年</td><td>0 次，第 5 年整批换</td></tr>
+<tr><th>主控板</th><td>12 块</td><td>168 元</td><td>2 年</td><td>1 次（第 3 年，2,016 元）</td></tr>
+<tr><th>传感器与执行器</th><td>6 套 × 6 件</td><td>420 元/套</td><td>3 年</td><td>1 次（第 4 年）</td></tr>
+<tr><th>锂电池组</th><td>12 组</td><td>95 元</td><td>2 年</td><td>1 次（第 3 年）</td></tr>
+<tr><th>杜邦线与结构件</th><td>按学期补</td><td>约 200 元/学期</td><td>消耗品</td><td>8 次</td></tr>
+<tr><th>投影与白板</th><td>1 套</td><td>6,800 元</td><td>6 年</td><td>0 次</td></tr>
+</tbody></table></div>
+<div class="note"><b>这张表和学费的关系：</b>设备成本是摊在四年里算的，不是一次收「器材费」。所以报名时说的「器材含在学费里」，指的就是上表所有耗材与到期更换；唯一例外是带回家备赛的竞赛套件，那部分收押金、按损耗结算。也正因为按四年摊，中途退费时只退未消耗课时，不会把已折旧的设备再折一次价。</div>`;
 
 const safety = `
 <div class="check">
