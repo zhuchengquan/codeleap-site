@@ -104,6 +104,7 @@ a { color: inherit; text-decoration: none; }
 
 /* 两栏：目录 + 正文 */
 .layout { display: grid; grid-template-columns: 192px 1fr; gap: 34px; align-items: start; }
+.layout > * { min-width: 0; }
 @media (max-width: 860px) { .layout { grid-template-columns: 1fr; gap: 20px; } }
 
 .toc { position: sticky; top: 74px; }
@@ -128,7 +129,8 @@ a { color: inherit; text-decoration: none; }
   .toc h5 { display: none; }
 }
 
-.doc { display: grid; gap: 30px; scroll-margin-top: 80px; }
+.doc { display: grid; grid-template-columns: minmax(0, 1fr); gap: 30px; scroll-margin-top: 80px; }
+.doc > * { min-width: 0; }
 .block { scroll-margin-top: 86px; }
 .block > header { margin-bottom: 12px; }
 .block .kicker { font-size: 11.5px; letter-spacing: .08em; color: var(--accent); font-family: var(--font-mono); }
