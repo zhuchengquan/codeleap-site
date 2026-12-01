@@ -204,7 +204,12 @@ a{color:inherit;text-decoration:none}
 <tr><td><b>凯</b></td><td>行吧。</td></tr>
 </table></div>
 <p>这段对话里，妈妈只做了三件事：<b>一直缩小范围</b>（从「都不想」缩到「猜数字」）、<b>只复述不评价</b>（「你是说程序判断错了」）、<b>把目标定小</b>（这周只搞清这一件）。没有一句「这有什么难的」。</p>
-<p>第二天他把代码带去问老师。老师没替他改，只让他加一行 <code>print(type(answer))</code>——他自己看见 <code>class 'str'</code>，愣了两秒说：「原来它一直拿文字跟我比大小。」回家第一句话是「不是我笨」。</p>
+<pre class="code" data-lang="py" data-title="Python 3 · 那一行 print(type()) 打出什么" data-bad="2,3">answer = input("你猜：")     # 输入 7，拿到的却是文字 "7"
+print(type(answer))          # &lt;class 'str'&gt; —— 不是数字
+print(answer + 1)            # TypeError：文字不能和数字相加
+
+answer = int(input("你猜："))  # 改这一行，比较就正常了
+print(answer + 1)            # 输出 8</pre><p>第二天他把代码带去问老师。老师没替他改，只让他加一行 <code>print(type(answer))</code>——他自己看见 <code>class 'str'</code>，愣了两秒说：「原来它一直拿文字跟我比大小。」回家第一句话是「不是我笨」。</p>
 <div class="box"><h4>事后复盘，三条</h4>
 <ul>
 <li><b>孩子说「都没意思」时，别停在这个答案上。</b>继续问「最最没意思的是哪节」，通常三次就能落到具体一件事。</li>
@@ -302,6 +307,7 @@ a{color:inherit;text-decoration:none}
 })();
 </script>
 <!-- /cl-ss:tail -->
+<script src="hl.js" defer></script>
 </body>
 </html>
 
